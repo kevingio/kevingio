@@ -4,11 +4,10 @@ Hi 👋 My name is Kevin Giovanni
 Web Developer
 -------------
 
-I've been learning web development for 8 years. I mostly use javascript to code with React and Vuejs. I also a backend developer for my personal projects using Laravel. I've experience working in E-Commerce, Enterprise Resource Planning (ERP), Point of Sales (POS), Solar Panel, and Software Agency.
+A software engineer with over eight years of experience building scalable, high-performance web applications for international teams. I earned my degree in Informatics Engineering, graduating with high honors. Throughout my career, I have worked across diverse sectors including Fintech, E-commerce, and Digital Advertising, moving from individual contributor roles to technical leadership. I specialize in modern frontend frameworks and cloud-native deployments, focusing on creating efficient systems that drive business growth.
 
 * 🌍  I'm based in Jakarta
 * ✉️  You can contact me at [kevinevraldo@gmail.com](mailto:kevinevraldo@gmail.com)
-* 🧠  I'm learning Flutter
 * 🤝  I'm open to collaborating on interesting projects
 
 <a href="https://www.github.com/kevingio" target="_blank" rel="noreferrer"><img
